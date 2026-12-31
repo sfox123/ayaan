@@ -30,7 +30,7 @@
     "coordinates": [81.475, 6.467],
     "iconUrl": "/images/icons/yala-icon.png",
     "description": "Yala National Park is one of the largest and most visited national parks in Sri Lanka, renowned for its diverse wildlife, including leopards, elephants, and a variety of bird species. It offers thrilling safari experiences.",
-    "images": ["/images/pois/yala_1.jpg", "/images/pois/yala_2.jpg"],
+    "images": ["/images/pois/yala_1.jpg"],
     "imageAlt": "Leopard in Yala National Park",
     "exploreLink": "/explore/yala",
     "districtName": "Hambantota"

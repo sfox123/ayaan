@@ -8,7 +8,6 @@ import { WhatsAppIcon } from "../Icons";
 const SLIDES = [
   { src: "/images/pois/sigiriya_1.jpg", label: "Sigiriya" },
   { src: "/images/pois/ella_1.jpg", label: "Nine Arches Bridge, Ella" },
-  { src: "/images/pois/yala_2.jpg", label: "Yala National Park" },
   { src: "/images/pois/mirisa_1.jpg", label: "Mirissa" },
   { src: "/images/pois/kandy_2.jpg", label: "Temple of the Tooth, Kandy" },
 ];
